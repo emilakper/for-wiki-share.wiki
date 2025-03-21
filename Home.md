@@ -44,6 +44,7 @@
 
 ### Пример выходного файла `collage_gt.json`
 
+```
 {
     "blur": {
         "kernel_size": 25
@@ -71,4 +72,4 @@
     "size_of_collage": 5,
     "size_of_margin": 25
 }
-
+```
